@@ -1,0 +1,110 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #e8f7e3; /* light green background */
+    min-height: 100vh;
+    color: #2d4a2d;
+    padding-bottom: 40px;
+}
+
+/* Header */
+header {
+    background: #6fcf5b; /* soft green */
+    padding: 25px;
+    text-align: center;
+    color: white;
+    border-bottom: 2px solid #5bb04c;
+    animation: fadeSlide 1s ease forwards;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+header h2 {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* WEEK BOXES */
+.weeks-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 25px;
+    gap: 15px;
+}
+
+.week-box {
+    background: #ffffff;
+    padding: 18px 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #2d4a2d;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.week-box:hover {
+    background: #6fcf5b;
+    color: white;
+    transform: scale(1.07);
+}
+
+/* MAIN VIEWER (plain white background) */
+#content-viewer {
+    width: 90%;
+    margin: 30px auto;
+    background: #ffffff; /* PLAIN DOWN */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    animation: fadeSlide 1s ease;
+}
+
+#week-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #2d4a2d;
+}
+
+/* IFRAME */
+iframe {
+    width: 100%;
+    height: 650px;
+    border: none;
+    background: #f6f6f6;
+    border-radius: 10px;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #6fcf5b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.download-btn:hover {
+    background: #5bb04c;
+    transform: scale(1.05);
+}
+
+/* ANIMATIONS */
+@keyframes fadeSlide {
+    0% { transform: translateY(-20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
